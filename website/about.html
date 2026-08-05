@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>college website</title>
+    <link rel="stylesheet" href="clg.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <section  class="sub-header"> 
+        <nav>
+           <a href=""><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS2CT3Nk2jqplGuD_WLsylRhGC8xf-P6YGxZoLp2xVDQ&s=10" alt=""></a>
+            
+            <div class="nav-links"   id="navLinks">
+                <i class="fa fa-times"  onclick="hideMenu()"></i>
+                <ul>
+                    
+                    <li><a href="clg_website.html">HOME</a></li>
+                    <li><a href="#">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa-solid fa-bars"  onclick="showMenu()"></i>
+        </nav>
+       
+            <h1>About-US</h1>
+            
+    </section>
+
+<!-- -------------------about us content----------------- -->
+
+<div   class="row">
+    <div class="about-col">
+        <h1>  We are the World's Biggest University</h1>
+        <p>Cauvery Institute of Technology (CIT), Mandya is a private engineering college located near the Mysore to Bangalore Highway in Karnataka. Established in 2014 by the Cauvery Education and Research Trust,<br> CIT is approved by the All India Council for Technical Education (AICTE) and is affiliated with Visvesvaraya Technological University (VTU), Belagavi. The institution focuses on providing accessible technical education across an 11-acre campus
+        Cauvery Institute of Technology (CIT) in Mandya receives mixed to decent feedback from students, maintaining an overall rating of around 3.9 out of 5 stars across student portals. <br> While the faculty and academic environment are widely praised, students frequently point out standard limitations in infrastructure and core-branch placements.</p>
+        <a href="blog.html"  class="hero-btn">EXPLORE NOW</a>
+    </div>
+    <div class="about-col">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS57BqU8sHAbkLcK-iRBVIOLlyc8kh35rS-QzfPvoOzHQ&s=10" alt="">
+    </div>
+</div>
+
+    
+
+
+
+<!-- -----------------footer-------------------- -->
+
+<section class="footer">
+    <h4>About-US</h4>
+    <p>Cauvery Istitute of Technology is setting standards for quality education and bright future. <br>cit is commited to the persanol, social and intellectual growth of students.</p>
+     <div class="icons">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+    </div>
+    <p> Made with  <i class="fa-regular fa-heart"></i> by Easy Tutorials</p>
+</section>
+
+
+
+
+
+
+
+
+<!-- -----------------javascript---------------- -->
+    <script>
+         var navLinks = document.getElementById("navLinks");
+
+         function showMenu(){
+            navLinks.style.right ="0";
+         }
+         function hideMenu(){
+            navLinks.style.right ="-200px";
+         }
+    </script>
+
+</body>
+</html>

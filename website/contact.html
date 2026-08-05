@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>college website</title>
+    <link rel="stylesheet" href="clg.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <section  class="sub-header"> 
+        <nav>
+            <a href=""><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTS2CT3Nk2jqplGuD_WLsylRhGC8xf-P6YGxZoLp2xVDQ&s=10" alt=""></a>
+            
+             <div class="nav-links"   id="navLinks">
+                <i class="fa fa-times"  onclick="hideMenu()"></i>
+                <ul>
+                    
+                    <li><a href="clg_website.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="courses.html">COURSES</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="#">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa-solid fa-bars"  onclick="showMenu()"></i>
+        </nav>
+       
+            <h1>Contact-US</h1> 
+    </section>
+
+
+<!-- -------------------contact content----------------- -->
+ <section   class="location">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d124693.00787856022!2d76.68941763250339!3d12.405913927333186!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bafa18555555555%3A0xc6860a4cc399deed!2sCauvery%20Institute%20Of%20Technology!5e0!3m2!1sen!2sin!4v1785233136653!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</section>
+
+<section  class="contact-us">
+    <div class="row">
+        <div class="contact-col">
+            <div>
+               <i class="fa-regular fa-house"></i>
+                <span>
+                    <h5>Mandya Mysore road, Sundahalli</h5>
+                    <p>Near highway republic school beside Sundahalli, mandya district </p>
+                </span>
+            </div>
+            <div>
+               <i class="fa-solid fa-phone"></i>
+                <span>
+                    <h5>+91 - 7975156490</h5>
+                    <p>Monday to Saturday, 9:00AM to 5:00pm</p>
+                </span>
+            </div>
+             <div>
+               <i class="fa-regular fa-message"></i>
+                <span>
+                    <h5> cauvery@gmail.com / athmeeyalakshmi123@gmail.com  </h5>
+                    <p>Email us your enuery</p>
+                </span>
+            </div>
+            
+        </div>
+        <div class="contact-col">
+            <form action="https://api.web3forms.com/submit" method="POST" >
+                <input type="hidden" name="access_key" value="c3cfd316-40a5-40b8-a3e6-c489bf587cdf">
+                <input type="text" name="name" placeholder="enter a name" required>
+                <input type="text" name="email" placeholder="enter a email" required>
+                <input type="text" name="" placeholder="enter a subject" required>
+                <textarea  rows="8"  name="message" placeholder="message" required></textarea>
+                <button type="submit" class="hero-btn red-btn">  <a href="C:\Users\Athmeeya\OneDrive\Desktop\frontend1\website\contact_form"></a> send a message  </button>
+            </form>
+        </div>
+    </div>
+
+</section>
+
+
+    
+
+
+
+<!-- -----------------footer-------------------- -->
+
+<section class="footer">
+    <h4>About-US</h4>
+    <p>Cauvery Istitute of Technology is setting standards for quality education and bright future. <br>cit is commited to the persanol, social and intellectual growth of students.</p>
+    
+      <div class="icons">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+    </div>
+    <p> Made with  <i class="fa-regular fa-heart"></i> by Easy Tutorials</p>
+</section>
+
+
+
+
+
+
+
+
+<!-- -----------------javascript---------------- -->
+    <script>
+         var navLinks = document.getElementById("navLinks");
+
+         function showMenu(){
+            navLinks.style.right ="0";
+         }
+         function hideMenu(){
+            navLinks.style.right ="-200px";
+         }
+    </script>
+
+</body>
+</html>
